@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0245/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0245/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 小道地經
+  identifiers:
+    krp: KR6i0245
+    cbeta: T15n0608
+    cbeta_old_id: T15n0608
+    authorityid: CA0003576
+    json_key: T0608
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0608.xml
+    old_id: T15n0608
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0245_000-T.yaml, hash: 'sha256:f38a72f2202fe597d9d3148296ec29c863ce05404e4fce09cbc43a4fdf747105'}
+  - {seq: 1, filename: KR6i0245_001-T.yaml, hash: 'sha256:ee9253d54dd8f4f6f7028ef08d966efb4b2158513f4952852699fc304503cba2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0245_000-T.markers.yaml, hash: 'sha256:edaa8010b017599c13fb71b9fbb21f1927247d613bbad0092a983dac553613a0'}
+  - {seq: 1, role: markers, filename: assets/KR6i0245_001-T.markers.yaml, hash: 'sha256:ab0eb741ca8a0e7552a9a7a4bc9107ed43f606c050cd37ac544ef4cb4996ed65'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0245_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1555
+  label: 小道地經
+  type: juan
+  level: 1
+hash: sha256:ea948283abe8c77df8f2fb16156c4be0151151ee39b30eacbe908e2af5fea010

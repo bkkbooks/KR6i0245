@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6i0245/v1
+canonical_location: https://kanripo.org/bkk/KR6i0245/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 小道地經
+  identifiers:
+    alt_id:
+    - T15n0608
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0608.xml
+    old_id: T15n0608
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0245_000.yaml, hash: 'sha256:f38a72f2202fe597d9d3148296ec29c863ce05404e4fce09cbc43a4fdf747105'}
+  - {seq: 1, filename: KR6i0245_001.yaml, hash: 'sha256:8fd083f27fd622879f4ad0471e20da10a5ee5099d92a9816e87ebe7ecb59cf3d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0245_001.markers.yaml, hash: 'sha256:49ff51c9ceae9e5a09202675ace7849070aaa881093d28e4d2e697cb52cc0e8c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0245_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1555
+  label: 小道地經
+  type: juan
+  level: 1
+hash: sha256:74e4917a956b2f669c052c03d03f01c70638bf1f8ee40f12745fa9722b839367
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
