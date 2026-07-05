@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0245_000.yaml, hash: 'sha256:f38a72f2202fe597d9d3148296ec29c863ce05404e4fce09cbc43a4fdf747105'}
-  - {seq: 1, filename: KR6i0245_001.yaml, hash: 'sha256:8fd083f27fd622879f4ad0471e20da10a5ee5099d92a9816e87ebe7ecb59cf3d'}
+  - {seq: 1, filename: KR6i0245_001.yaml, hash: 'sha256:ee9253d54dd8f4f6f7028ef08d966efb4b2158513f4952852699fc304503cba2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0245_001.markers.yaml, hash: 'sha256:49ff51c9ceae9e5a09202675ace7849070aaa881093d28e4d2e697cb52cc0e8c'}
+  - {seq: 0, role: markers, filename: assets/KR6i0245_000.markers.yaml, hash: 'sha256:5ab45c7a1937b3ea2ac77f1eb81971f8e30b353c7b2b789005b6396ee9b58384'}
+  - {seq: 1, role: markers, filename: assets/KR6i0245_001.markers.yaml, hash: 'sha256:5227502d57a7d5358c4ce32f8f87284a8069ccbde2fddedeaa7b122bcabcf631'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 小道地經
   type: juan
   level: 1
-hash: sha256:74e4917a956b2f669c052c03d03f01c70638bf1f8ee40f12745fa9722b839367
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:09571c3bb668174748c9cd85fc8fd3c8022c7b8a238e1493c50c2a7c62d52d20
