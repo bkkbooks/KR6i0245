@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0245/v1
 canonical_location: https://kanripo.org/bkk/KR6i0245/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 小道地經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0245_000.yaml, hash: 'sha256:f38a72f2202fe597d9d3148296ec29c863ce05404e4fce09cbc43a4fdf747105'}
-  - {seq: 1, filename: KR6i0245_001.yaml, hash: 'sha256:ee9253d54dd8f4f6f7028ef08d966efb4b2158513f4952852699fc304503cba2'}
+  - {seq: 1, filename: KR6i0245_001.yaml, hash: 'sha256:b15e487ee4716dd22a87b293b027b13aad9abc9aa5d56ad0ec0eb01348d58e27'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0245_000.markers.yaml, hash: 'sha256:5ab45c7a1937b3ea2ac77f1eb81971f8e30b353c7b2b789005b6396ee9b58384'}
-  - {seq: 1, role: markers, filename: assets/KR6i0245_001.markers.yaml, hash: 'sha256:5227502d57a7d5358c4ce32f8f87284a8069ccbde2fddedeaa7b122bcabcf631'}
+  - {seq: 1, role: markers, filename: assets/KR6i0245_001.markers.yaml, hash: 'sha256:283ead45ff930b1225c0239095ee89719d70e945060d9ddca8490b2d81f6c4a4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 小道地經
   type: juan
   level: 1
-hash: sha256:09571c3bb668174748c9cd85fc8fd3c8022c7b8a238e1493c50c2a7c62d52d20
+hash: sha256:83a259b135fb711febdf8fd3ad6d842b33513059aa9a156375d866b6fbc9fae7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
